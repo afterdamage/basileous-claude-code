@@ -1,0 +1,14 @@
+{
+  "name": "basileous",
+  "owner": {
+    "name": "Vasil Vasilev"
+  },
+  "description": "Basileous colour themes for Claude Code",
+  "plugins": [
+    {
+      "name": "basileous",
+      "source": "./plugins/basileous",
+      "description": "Basileous Dark and Light colour themes for Claude Code"
+    }
+  ]
+}

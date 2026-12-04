@@ -1,0 +1,8 @@
+{
+  "name": "basileous",
+  "version": "1.0.0",
+  "description": "Basileous Dark and Light colour themes for Claude Code",
+  "author": { "name": "Vasil Vasilev" },
+  "homepage": "https://basileous.com",
+  "license": "MIT"
+}
